@@ -1,36 +1,36 @@
 # 👩🏻‍💻 Camila de Assunção
 
-**`Estudante de Ciência da Computação | Desenvolvedora Java`**
+**`Computer Science Student | Java Developer`**
 
-Me chamo Camila de Assunção. Concluí o ensino médio técnico em Informática, o que me deu uma ótima base para a tecnologia, e atualmente estou cursando Ciência da Computação. Minha linguagem principal e maior foco é o **Java**, mas também possuo conhecimentos básicos em desenvolvimento front-end com HTML, CSS e JavaScript. Compartilho um pouco de mim no meu Instagram, no perfil [@camis_dea](https://www.instagram.com/camis_dea?igsh=M2xldnIzYXZoa2k5&utm_source=qr).
+I am Camila de Assunção, a Computer Science student at **FURB**. I hold a technical degree in Information Technology from **IFSC**, which provided me with a solid foundation in computing. My primary focus and main language is **Java**, though I also have foundational knowledge in front-end development (HTML, CSS, and JavaScript). I am passionate about software development and constantly looking for new challenges.
 
 <p align="left">
-    <a href="https://www.instagram.com/camis_dea?igsh=M2xldnIzYXZoa2k5&utm_source=qr">
+    <a href="https://www.linkedin.com/in/camiladassuncao">
         <img 
-            alt="Instagram" 
-            title="Me siga no Instagram" 
-            src="https://custom-icon-badges.demolab.com/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
+            alt="LinkedIn" 
+            title="Connect with me on LinkedIn" 
+            src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
         />
     </a>
-    <a href="https://github.com/[SEU_USUARIO_GITHUB]?tab=repositories&sort=stargazers">
+    <a href="https://github.com/camiladea?tab=repositories&sort=stargazers">
         <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/camiladea?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
+            alt="Total stars" 
+            title="GitHub Total Stars" 
+            src="https://custom-icon-badges.demolab.com/github/stars/camiladea?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=Stars"
         />
     </a>
-    <a href="https://github.com/[SEU_USUARIO_GITHUB]?tab=followers">
+    <a href="https://github.com/camiladea?tab=followers">
         <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/camiladea?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
+            alt="Followers" 
+            title="Follow me on GitHub" 
+            src="https://custom-icon-badges.demolab.com/github/followers/camiladea?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Followers&logoColor=white"
         />
     </a>
 </p>
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+### 🤖 Languages and Technologies
 
 <img 
     align="left" 
